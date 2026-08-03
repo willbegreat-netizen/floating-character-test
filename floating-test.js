@@ -1,10 +1,5 @@
-console.log("FLOATING TEST LOADED");
-
 class FloatingTest extends HTMLElement {
   connectedCallback() {
-
-    console.log("CUSTOM ELEMENT CONNECTED");
-
     this.innerHTML = `
       <style>
         .circle {
@@ -16,9 +11,22 @@ class FloatingTest extends HTMLElement {
           background: red;
           border-radius: 50%;
           z-index: 999999;
-          pointer-events: none;
+        }
+
+        .text {
+          position: fixed;
+          right: 20px;
+          bottom: 100px;
+          background: black;
+          color: white;
+          padding: 10px;
+          z-index: 999999;
         }
       </style>
+
+      <div class="text">
+        JS RUNNING
+      </div>
 
       <div class="circle"></div>
     `;
