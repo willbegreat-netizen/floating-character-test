@@ -1,5 +1,10 @@
+console.log("FLOATING TEST LOADED");
+
 class FloatingTest extends HTMLElement {
   connectedCallback() {
+
+    console.log("CUSTOM ELEMENT CONNECTED");
+
     this.innerHTML = `
       <style>
         .circle {
